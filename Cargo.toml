@@ -1,0 +1,22 @@
+[package]
+name = "fernet"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "Authenticated symmetric tokens (Fernet specification: AES-128-CBC + HMAC-SHA256) shaped like cryptography.fernet."
+repository = "https://github.com/Bindles/fernet"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/fernet"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
+
+[dependencies]
+aes = { version = "0.8" }
+cbc = { version = "0.1", features = ["alloc"] }
+hmac = { version = "0.12" }
+sha2 = { version = "0.10" }
+base64 = { version = "0.22" }
+getrandom = { version = "0.2" }
+thiserror = { version = "2" }
